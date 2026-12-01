@@ -15,7 +15,7 @@ updatePrice = () ->
   $(".total")[0].scrollTop = $(".total")[0].scrollHeight
 
 updateCalculations = () ->
-  $(".choice").click () ->
+  $(".choice").on "click", () ->
     $(this).parent().find(".choice").removeClass('selected')
     $(this).addClass('selected')
     $discounts = $(this).find('.discount')
