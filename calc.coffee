@@ -21,13 +21,13 @@ updateCalculations = () ->
     $discounts = $(this).find('.discount')
     if $discounts.length == 1
       name = $discounts.attr('name')
-      achievements.flag name
+      window.achievements?.flag? name
 
     updatePrice()
 
   updatePrice()
 
-achievements.define ['no_codebase', 'no_developers'], 
+window.achievements?.define? ['no_codebase', 'no_developers'],
   title : '255 BITS Product',
   message : 'Let us work with you to define a product',
   discount : 0.25
